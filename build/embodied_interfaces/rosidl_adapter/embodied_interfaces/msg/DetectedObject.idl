@@ -1,0 +1,47 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from embodied_interfaces/msg/DetectedObject.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+#include "geometry_msgs/msg/Point.idl"
+
+module embodied_interfaces {
+  module msg {
+    typedef float float__4[4];
+    @verbatim (language="comment", text=
+      "A single semantic detection, already back-projected into world coordinates." "\n"
+      "This is the unit the whole perception -> world-model -> executor chain" "\n"
+      "passes around; nothing downstream of perception_node touches pixels again.")
+    struct DetectedObject {
+      @verbatim (language="comment", text=
+        "lowercase COCO-style class, e.g. \"bottle\"")
+      string class_name;
+
+      @verbatim (language="comment", text=
+        "free-text attribute from the LLM parse, \"\" if none")
+      string attribute;
+
+      @verbatim (language="comment", text=
+        "detector confidence, [0, 1]")
+      float confidence;
+
+      @verbatim (language="comment", text=
+        "world-frame (x, y, 0.0) estimate")
+      geometry_msgs::msg::Point position;
+
+      @verbatim (language="comment", text=
+        "x1 y1 x2 y2, image pixels, for debug overlays only")
+      float__4 bbox;
+
+      @verbatim (language="comment", text=
+        "sensor time this detection came from")
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        "\"vision\" or \"ground_truth\" -- see object_detector.py's" "\n"
+        "ground_truth_* docstrings for why this must be tracked" "\n"
+        "explicitly and never silently defaulted.")
+      string source;
+    };
+  };
+};

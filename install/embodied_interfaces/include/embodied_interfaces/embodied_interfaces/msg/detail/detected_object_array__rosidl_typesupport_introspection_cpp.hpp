@@ -1,0 +1,1 @@
+/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_typesupport_introspection_cpp/embodied_interfaces/msg/detail/detected_object_array__rosidl_typesupport_introspection_cpp.hpp

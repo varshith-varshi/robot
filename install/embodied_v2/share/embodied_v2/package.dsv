@@ -1,0 +1,9 @@
+source;share/embodied_v2/hook/pythonpath.ps1
+source;share/embodied_v2/hook/pythonpath.dsv
+source;share/embodied_v2/hook/pythonpath.sh
+source;share/embodied_v2/hook/ament_prefix_path.ps1
+source;share/embodied_v2/hook/ament_prefix_path.dsv
+source;share/embodied_v2/hook/ament_prefix_path.sh
+source;../../build/embodied_v2/share/embodied_v2/hook/pythonpath_develop.ps1
+source;../../build/embodied_v2/share/embodied_v2/hook/pythonpath_develop.dsv
+source;../../build/embodied_v2/share/embodied_v2/hook/pythonpath_develop.sh

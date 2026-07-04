@@ -1,0 +1,39 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from embodied_interfaces/action/ExecuteMission.action
+// generated code does not contain a copyright notice
+
+#include "embodied_interfaces/msg/TaskSpec.idl"
+#include "geometry_msgs/msg/Point.idl"
+
+module embodied_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Top-level entry point: one natural-language instruction in, task-complete" "\n"
+      "out. This is the AutoRT-style orchestration boundary -- everything above" "\n"
+      "this line is \"what should the robot do\", everything below is \"how\"." "\n"
+      "A future multi-step planner just calls this action repeatedly / chains" "\n"
+      "instructions server-side; the interface itself doesn't need to change.")
+    struct ExecuteMission_Goal {
+      string instruction;
+    };
+    struct ExecuteMission_Result {
+      boolean success;
+
+      string message;
+
+      @verbatim (language="comment", text=
+        "echoed back for logging/replay")
+      embodied_interfaces::msg::TaskSpec task;
+    };
+    struct ExecuteMission_Feedback {
+      @verbatim (language="comment", text=
+        "\"PLANNING\" | \"SCAN\" | \"INVESTIGATE\" | \"APPROACH\"" "\n"
+        "| \"ARRIVED\" | \"EXECUTING_ACTION\" | \"DONE\" | \"FAILED\"")
+      string state;
+
+      string status_text;
+
+      geometry_msgs::msg::Point last_known_target_xy;
+    };
+  };
+};

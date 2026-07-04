@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from embodied_interfaces/msg/ObstacleArray.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+#include "std_msgs/msg/Header.idl"
+
+module embodied_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "Clustered obstacle centroids in the world XY plane, at whatever sense_range" "\n"
+      "the caller asked perception_node for. Deliberately 2D + untyped (no class" "\n"
+      "label) -- see perception_utils.perceive_obstacles's docstring: obstacle" "\n"
+      "avoidance doesn't need to know *what* something is, only where it is.")
+    struct ObstacleArray {
+      std_msgs::msg::Header header;
+
+      sequence<geometry_msgs::msg::Point> centroids;
+
+      @verbatim (language="comment", text=
+        "clustering/inflation radius used to produce these," "\n"
+        "so the navigator's APF and the world model's" "\n"
+        "costmap inflation stay consistent with whatever" "\n"
+        "produced this specific message")
+      float radius;
+    };
+  };
+};

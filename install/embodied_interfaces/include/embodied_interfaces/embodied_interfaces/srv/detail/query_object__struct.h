@@ -1,0 +1,1 @@
+/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_generator_c/embodied_interfaces/srv/detail/query_object__struct.h

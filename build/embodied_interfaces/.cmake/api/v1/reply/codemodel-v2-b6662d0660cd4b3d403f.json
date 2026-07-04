@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-60f18d54729f69b8387a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "embodied_interfaces__py",
+					"jsonFile" : "directory-embodied_interfaces__py-5780949009193b295ac6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/white-devil/Documents/robot_ws/build/embodied_interfaces/embodied_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "embodied_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_embodied_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_embodied_interfaces_egg-dbf78344ba26dd695561.json",
+					"name" : "ament_cmake_python_build_embodied_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_embodied_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_embodied_interfaces-04e00cdbcfb2d312f8ef.json",
+					"name" : "ament_cmake_python_symlink_embodied_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces-8e748e326c2eddbbb889.json",
+					"name" : "embodied_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces__cpp-8898e7c998ea78d356dc.json",
+					"name" : "embodied_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "embodied_interfaces__py::@7c56bf94e935c7d6d360",
+					"jsonFile" : "target-embodied_interfaces__py-6e6fd430188565151fbb.json",
+					"name" : "embodied_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces__rosidl_generator_c-0e7fbebd18daef02a5d4.json",
+					"name" : "embodied_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces__rosidl_generator_py-a08ed7b6964b2e03bb4f.json",
+					"name" : "embodied_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces__rosidl_generator_type_description-04e14363854f559028e7.json",
+					"name" : "embodied_interfaces__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces__rosidl_typesupport_c-2753cb81893c6a3b5ae3.json",
+					"name" : "embodied_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces__rosidl_typesupport_cpp-69880a72054f7260c5f3.json",
+					"name" : "embodied_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces__rosidl_typesupport_fastrtps_c-a51daf542e64d21c755c.json",
+					"name" : "embodied_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces__rosidl_typesupport_fastrtps_cpp-25120594121693e75f40.json",
+					"name" : "embodied_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces__rosidl_typesupport_introspection_c-f3ae68871b18cd2948e2.json",
+					"name" : "embodied_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces__rosidl_typesupport_introspection_cpp-cb8bc3f2d82a205609d6.json",
+					"name" : "embodied_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces_s__rosidl_typesupport_c-937a1acb85b6badefe9d.json",
+					"name" : "embodied_interfaces_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces_s__rosidl_typesupport_fastrtps_c-5cb0430c349346a0504a.json",
+					"name" : "embodied_interfaces_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces_s__rosidl_typesupport_introspection_c-71d3841ac08b1b7208ba.json",
+					"name" : "embodied_interfaces_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "embodied_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-embodied_interfaces_uninstall-13c149fbe58820a1bfcc.json",
+					"name" : "embodied_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-e9155341185aa604376d.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/white-devil/Documents/robot_ws/build/embodied_interfaces",
+		"source" : "/home/white-devil/Documents/robot_ws/src/embodied_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

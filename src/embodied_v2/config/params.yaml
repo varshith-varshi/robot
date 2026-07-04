@@ -1,0 +1,36 @@
+# Single source of truth for tunables. Every value here has a direct V1
+# ancestor (see the comment on each) -- V2 does not silently retune
+# anything, it just gives each constant one place to live instead of being
+# duplicated across play_actor.py / object_detector.py / perception_utils.py.
+
+perception_node:
+  ros__parameters:
+    model_path: "yolov8n.pt"
+    device: "cpu"
+    world_frame: "map"
+    camera_frame: "ego_camera"
+    obstacle_sense_range: 4.5      # V1 DISCOVERY_RANGE
+    detection_period_sec: 0.2      # 5 Hz semantic detection; obstacles run every depth frame
+
+world_model_node:
+  ros__parameters:
+    grid_size_m: 20.0
+    grid_resolution_m: 0.1
+    grid_publish_period_sec: 0.2
+    grid_decay_per_sec: 0.15
+    world_frame: "map"
+
+navigator_node:
+  ros__parameters:
+    control_period_sec: 0.05       # 20 Hz
+    replan_check_period_sec: 0.5
+
+sim_bridge_node:
+  ros__parameters:
+    actor_checkpoint: "/home/white-devil/Downloads/actor_19999.pt"
+    world_frame: "map"
+    camera_frame: "ego_camera"
+
+task_planner_node:
+  ros__parameters:
+    anthropic_api_key_env: "ANTHROPIC_API_KEY"

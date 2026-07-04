@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>embodied_v2</name>
+  <version>2.0.0</version>
+  <description>
+    V2 embodied humanoid task stack: natural-language instruction ->
+    LLM task planning -> open-vocabulary perception -> persistent world
+    model (semantic memory + occupancy grid) -> A*-plus-APF navigation with
+    replanning -> orchestrated task execution. Built as six ROS 2 nodes
+    around the embodied_interfaces contract, extending (not replacing) the
+    V1 play_actor.py prototype's LLM planner, YOLO detector, and
+    modified-APF controller.
+  </description>
+  <maintainer email="you@example.com">robot-team</maintainer>
+  <license>Apache-2.0</license>
+
+  <depend>rclpy</depend>
+  <depend>embodied_interfaces</depend>
+  <depend>std_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>tf2_ros</depend>
+  <depend>cv_bridge</depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

@@ -1,0 +1,1 @@
+/home/white-devil/Documents/robot_ws/src/embodied_interfaces/msg/DetectedObjectArray.msg

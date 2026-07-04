@@ -1,0 +1,16 @@
+action/ExecuteMission.action
+action/ExecuteMission.idl
+action/NavigateToTarget.action
+action/NavigateToTarget.idl
+msg/DetectedObject.idl
+msg/DetectedObject.msg
+msg/DetectedObjectArray.idl
+msg/DetectedObjectArray.msg
+msg/ObstacleArray.idl
+msg/ObstacleArray.msg
+msg/TaskSpec.idl
+msg/TaskSpec.msg
+srv/ParseInstruction.idl
+srv/ParseInstruction.srv
+srv/QueryObject.idl
+srv/QueryObject.srv

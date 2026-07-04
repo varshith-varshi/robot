@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "embodied_interfaces__py",
+		"source" : "/home/white-devil/Documents/robot_ws/build/embodied_interfaces/embodied_interfaces__py"
+	}
+}

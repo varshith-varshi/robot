@@ -1,0 +1,61 @@
+[0.000000] (-) TimerEvent: {}
+[0.000223] (-) JobUnselected: {'identifier': 'embodied_interfaces'}
+[0.000280] (embodied_v2) JobQueued: {'identifier': 'embodied_v2', 'dependencies': OrderedDict({'embodied_interfaces': '/home/white-devil/Documents/robot_ws/install/embodied_interfaces'})}
+[0.000313] (embodied_v2) JobStarted: {'identifier': 'embodied_v2'}
+[0.098666] (-) TimerEvent: {}
+[0.199064] (-) TimerEvent: {}
+[0.299471] (-) TimerEvent: {}
+[0.399864] (-) TimerEvent: {}
+[0.500699] (-) TimerEvent: {}
+[0.601151] (-) TimerEvent: {}
+[0.701659] (-) TimerEvent: {}
+[0.802371] (-) TimerEvent: {}
+[0.904003] (-) TimerEvent: {}
+[1.005247] (-) TimerEvent: {}
+[1.083888] (embodied_v2) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/white-devil/Documents/robot_ws/build/embodied_v2/build', '--no-deps', 'symlink_data'], 'cwd': '/home/white-devil/Documents/robot_ws/build/embodied_v2', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/white-devil', 'LANGUAGE': 'en_IN:en', 'USER': 'white-devil', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-gb","osLocale":"en-in","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/antigravity/resources/app/out/nls.messages.json","locale":"en-gb","availableLanguages":{}}', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/white-devil', 'CHROME_DESKTOP': 'antigravity.desktop', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/white-devil/Documents/robot_ws', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/white-devil/.nvm/versions/node/v22.22.3/bin', 'NVM_INC': '/home/white-devil/.nvm/versions/node/v22.22.3/include/node', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-4f72f217-1.10-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/antigravity.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'MANAGERPID': '3601', 'SYSTEMD_EXEC_PID': '4131', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', '_CE_M': '', '_CONDA_ROOT': '/home/white-devil/miniconda3', 'ANTIGRAVITY_AGENT': '1', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '444269', 'NVM_DIR': '/home/white-devil/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/white-devil/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'white-devil', 'JOURNAL_STREAM': '8:20960', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'white-devil', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'ANTIGRAVITY_EDITOR_APP_ROOT': '/usr/share/antigravity/resources/app', 'PATH': '/home/white-devil/.local/bin:/home/white-devil/.nvm/versions/node/v22.22.3/bin:/home/white-devil/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/white-devil/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/whitedevil-Acer-ALG-AL15G-53:@/tmp/.ICE-unix/4096,unix/whitedevil-Acer-ALG-AL15G-53:/tmp/.ICE-unix/4096', 'INVOCATION_ID': 'a237f765dfe44c3d91e671a9fb419b9d', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': '', 'SBX_CHROME_API_RQ': '1', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/white-devil/Documents/robot_ws/install/embodied_interfaces:/home/white-devil/ros2_ws/install/vision_follower_pkg:/home/white-devil/ros2_ws/install/my_first_robot:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/white-devil/miniconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/white-devil/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'ANTIGRAVITY_TRAJECTORY_ID': '7fd7c4b1-950f-47d2-855c-03c72e911950', 'PWD': '/home/white-devil/Documents/robot_ws/build/embodied_v2', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/white-devil/miniconda3/bin/conda', 'VSCODE_CODE_CACHE_PATH': '/home/white-devil/.config/Antigravity/CachedData/15487b3041e65228cae24980a3f796c905ef582c', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/white-devil/Documents/robot_ws/build/embodied_v2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/white-devil/Documents/robot_ws/install/embodied_v2/lib/python3.12/site-packages:/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages:/home/white-devil/ros2_ws/build/vision_follower_pkg:/home/white-devil/ros2_ws/install/vision_follower_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/white-devil/Documents/robot_ws/install/embodied_interfaces:/home/white-devil/ros2_ws/install/my_first_robot:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'VSCODE_PID': '444269'}, 'shell': False}
+[1.105350] (-) TimerEvent: {}
+[1.207859] (-) TimerEvent: {}
+[1.213589] (embodied_v2) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options\n'}
+[1.213807] (embodied_v2) StderrLine: {'line': b'!!\n'}
+[1.213906] (embodied_v2) StderrLine: {'line': b'\n'}
+[1.213986] (embodied_v2) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.214073] (embodied_v2) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[1.214151] (embodied_v2) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[1.214225] (embodied_v2) StderrLine: {'line': b'\n'}
+[1.214299] (embodied_v2) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[1.214389] (embodied_v2) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[1.214464] (embodied_v2) StderrLine: {'line': b'\n'}
+[1.214537] (embodied_v2) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[1.214611] (embodied_v2) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.214684] (embodied_v2) StderrLine: {'line': b'\n'}
+[1.214759] (embodied_v2) StderrLine: {'line': b'!!\n'}
+[1.214834] (embodied_v2) StderrLine: {'line': b'  opt = self.warn_dash_deprecation(opt, section)\n'}
+[1.307925] (-) TimerEvent: {}
+[1.390263] (embodied_v2) StdoutLine: {'line': b'running develop\n'}
+[1.408021] (-) TimerEvent: {}
+[1.508328] (-) TimerEvent: {}
+[1.579583] (embodied_v2) StdoutLine: {'line': b'running egg_info\n'}
+[1.603600] (embodied_v2) StdoutLine: {'line': b'writing embodied_v2.egg-info/PKG-INFO\n'}
+[1.604048] (embodied_v2) StdoutLine: {'line': b'writing dependency_links to embodied_v2.egg-info/dependency_links.txt\n'}
+[1.604326] (embodied_v2) StdoutLine: {'line': b'writing entry points to embodied_v2.egg-info/entry_points.txt\n'}
+[1.604611] (embodied_v2) StdoutLine: {'line': b'writing requirements to embodied_v2.egg-info/requires.txt\n'}
+[1.604795] (embodied_v2) StdoutLine: {'line': b'writing top-level names to embodied_v2.egg-info/top_level.txt\n'}
+[1.608406] (-) TimerEvent: {}
+[1.639299] (embodied_v2) StdoutLine: {'line': b"reading manifest file 'embodied_v2.egg-info/SOURCES.txt'\n"}
+[1.640179] (embodied_v2) StdoutLine: {'line': b"writing manifest file 'embodied_v2.egg-info/SOURCES.txt'\n"}
+[1.658762] (embodied_v2) StdoutLine: {'line': b'running build_ext\n'}
+[1.659046] (embodied_v2) StdoutLine: {'line': b'Creating /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/python3.12/site-packages/embodied-v2.egg-link (link to .)\n'}
+[1.659309] (embodied_v2) StdoutLine: {'line': b'Installing navigator_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2\n'}
+[1.659507] (embodied_v2) StdoutLine: {'line': b'Installing perception_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2\n'}
+[1.659645] (embodied_v2) StdoutLine: {'line': b'Installing robot_viewer_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2\n'}
+[1.659772] (embodied_v2) StdoutLine: {'line': b'Installing sim_bridge_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2\n'}
+[1.659884] (embodied_v2) StdoutLine: {'line': b'Installing task_executor_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2\n'}
+[1.660010] (embodied_v2) StdoutLine: {'line': b'Installing task_planner_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2\n'}
+[1.660105] (embodied_v2) StdoutLine: {'line': b'Installing world_model_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2\n'}
+[1.660199] (embodied_v2) StdoutLine: {'line': b'\n'}
+[1.660295] (embodied_v2) StdoutLine: {'line': b'Installed /home/white-devil/Documents/robot_ws/build/embodied_v2\n'}
+[1.660399] (embodied_v2) StdoutLine: {'line': b'running symlink_data\n'}
+[1.693697] (embodied_v2) CommandEnded: {'returncode': 0}
+[1.708499] (-) TimerEvent: {}
+[1.711181] (embodied_v2) JobEnded: {'identifier': 'embodied_v2', 'rc': 0}
+[1.711583] (-) EventReactorShutdown: {}

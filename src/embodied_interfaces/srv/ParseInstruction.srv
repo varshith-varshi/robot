@@ -1,0 +1,5 @@
+string instruction
+---
+bool success
+string message              # error detail if success == False
+embodied_interfaces/TaskSpec task

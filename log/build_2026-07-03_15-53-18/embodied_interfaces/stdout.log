@@ -1,0 +1,403 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+-- Found PythonExtra: /usr/bin/python3  
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/white-devil/Documents/robot_ws/build/embodied_interfaces
+[  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[  1%] Built target ament_cmake_python_symlink_embodied_interfaces
+running egg_info
+creating embodied_interfaces.egg-info
+writing embodied_interfaces.egg-info/PKG-INFO
+writing dependency_links to embodied_interfaces.egg-info/dependency_links.txt
+writing top-level names to embodied_interfaces.egg-info/top_level.txt
+writing manifest file 'embodied_interfaces.egg-info/SOURCES.txt'
+reading manifest file 'embodied_interfaces.egg-info/SOURCES.txt'
+writing manifest file 'embodied_interfaces.egg-info/SOURCES.txt'
+[  1%] Built target ament_cmake_python_build_embodied_interfaces_egg
+[  1%] Built target embodied_interfaces__rosidl_generator_type_description
+[  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[  2%] Built target embodied_interfaces__cpp
+[  6%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/msg/detail/detected_object__description.c.o[0m
+[  6%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/msg/detail/task_spec__description.c.o[0m
+[  6%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/msg/detail/detected_object_array__type_support.c.o[0m
+[  6%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/msg/detail/obstacle_array__description.c.o[0m
+[  7%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/msg/detail/detected_object_array__functions.c.o[0m
+[  8%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/srv/detail/parse_instruction__type_support.c.o[0m
+[ 10%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/srv/detail/query_object__description.c.o[0m
+[ 10%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/msg/detail/obstacle_array__functions.c.o[0m
+[ 11%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/msg/detail/detected_object__type_support.c.o[0m
+[ 12%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/srv/detail/parse_instruction__description.c.o[0m
+[ 14%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/msg/detail/task_spec__functions.c.o[0m
+[ 14%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/srv/detail/parse_instruction__functions.c.o[0m
+[ 15%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/msg/detail/obstacle_array__type_support.c.o[0m
+[ 16%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/msg/detail/task_spec__type_support.c.o[0m
+[ 17%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/msg/detail/detected_object_array__description.c.o[0m
+[ 18%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/msg/detail/detected_object__functions.c.o[0m
+[ 19%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/srv/detail/query_object__functions.c.o[0m
+[ 20%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/srv/detail/query_object__type_support.c.o[0m
+[ 21%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/action/detail/navigate_to_target__functions.c.o[0m
+[ 22%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/action/detail/navigate_to_target__description.c.o[0m
+[ 24%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/action/detail/execute_mission__description.c.o[0m
+[ 24%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/action/detail/navigate_to_target__type_support.c.o[0m
+[ 25%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/action/detail/execute_mission__functions.c.o[0m
+[ 25%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_c.dir/rosidl_generator_c/embodied_interfaces/action/detail/execute_mission__type_support.c.o[0m
+[ 26%] [32m[1mLinking C shared library libembodied_interfaces__rosidl_generator_c.so[0m
+[ 26%] Built target embodied_interfaces__rosidl_generator_c
+[ 28%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[ 28%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[ 28%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[ 29%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[ 30%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[ 31%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[ 32%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/embodied_interfaces/action/navigate_to_target__type_support.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/embodied_interfaces/msg/task_spec__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/embodied_interfaces/msg/detected_object_array__type_support.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/embodied_interfaces/msg/obstacle_array__type_support.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/embodied_interfaces/action/execute_mission__type_support.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/embodied_interfaces/msg/detected_object__type_support.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/embodied_interfaces/srv/parse_instruction__type_support.cpp.o[0m
+[ 36%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/embodied_interfaces/srv/query_object__type_support.cpp.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/embodied_interfaces/msg/detail/detected_object__type_support.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/embodied_interfaces/msg/detail/task_spec__type_support.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/embodied_interfaces/msg/detail/detected_object_array__type_support.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/embodied_interfaces/msg/detail/obstacle_array__type_support.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/embodied_interfaces/srv/detail/parse_instruction__type_support.cpp.o[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/embodied_interfaces/srv/detail/query_object__type_support.cpp.o[0m
+[ 45%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/embodied_interfaces/action/detail/navigate_to_target__type_support.cpp.o[0m
+[ 46%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/embodied_interfaces/msg/detected_object__type_support.cpp.o[0m
+[ 47%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/embodied_interfaces/msg/detected_object_array__type_support.cpp.o[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/embodied_interfaces/action/detail/execute_mission__type_support.cpp.o[0m
+[ 49%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/embodied_interfaces/msg/task_spec__type_support.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/embodied_interfaces/msg/obstacle_array__type_support.cpp.o[0m
+[ 51%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/embodied_interfaces/srv/parse_instruction__type_support.cpp.o[0m
+[ 52%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/embodied_interfaces/srv/query_object__type_support.cpp.o[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/embodied_interfaces/action/navigate_to_target__type_support.cpp.o[0m
+[ 54%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/embodied_interfaces/msg/detail/detected_object__type_support.c.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/embodied_interfaces/action/execute_mission__type_support.cpp.o[0m
+[ 56%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/embodied_interfaces/msg/detail/detected_object_array__type_support.c.o[0m
+[ 57%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/embodied_interfaces/msg/detail/task_spec__type_support.c.o[0m
+[ 58%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/embodied_interfaces/msg/detail/obstacle_array__type_support.c.o[0m
+[ 59%] [32m[1mLinking CXX shared library libembodied_interfaces__rosidl_typesupport_c.so[0m
+[ 60%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/embodied_interfaces/srv/detail/query_object__type_support.c.o[0m
+[ 61%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/embodied_interfaces/srv/detail/parse_instruction__type_support.c.o[0m
+[ 62%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/embodied_interfaces/action/detail/navigate_to_target__type_support.c.o[0m
+[ 63%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/embodied_interfaces/action/detail/execute_mission__type_support.c.o[0m
+[ 63%] Built target embodied_interfaces__rosidl_typesupport_c
+[ 64%] [32m[1mLinking C shared library libembodied_interfaces__rosidl_typesupport_introspection_c.so[0m
+[ 65%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/embodied_interfaces/msg/detail/dds_fastrtps/task_spec__type_support.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/embodied_interfaces/srv/detail/dds_fastrtps/parse_instruction__type_support.cpp.o[0m
+[ 67%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/embodied_interfaces/msg/detail/dds_fastrtps/detected_object_array__type_support.cpp.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/embodied_interfaces/msg/detail/dds_fastrtps/detected_object__type_support.cpp.o[0m
+[ 69%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/detected_object__type_support_c.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/embodied_interfaces/msg/detail/dds_fastrtps/obstacle_array__type_support.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/embodied_interfaces/srv/detail/dds_fastrtps/query_object__type_support.cpp.o[0m
+[ 72%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/embodied_interfaces/action/detail/dds_fastrtps/navigate_to_target__type_support.cpp.o[0m
+[ 73%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/embodied_interfaces/action/detail/dds_fastrtps/execute_mission__type_support.cpp.o[0m
+[ 74%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/detected_object_array__type_support_c.cpp.o[0m
+[ 74%] Built target embodied_interfaces__rosidl_typesupport_introspection_c
+[ 75%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/task_spec__type_support_c.cpp.o[0m
+[ 76%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/obstacle_array__type_support_c.cpp.o[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/srv/detail/parse_instruction__type_support_c.cpp.o[0m
+[ 78%] [32m[1mLinking CXX shared library libembodied_interfaces__rosidl_typesupport_cpp.so[0m
+[ 78%] Built target embodied_interfaces__rosidl_typesupport_cpp
+[ 79%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/srv/detail/query_object__type_support_c.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/action/detail/navigate_to_target__type_support_c.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/action/detail/execute_mission__type_support_c.cpp.o[0m
+[ 82%] [32m[1mLinking CXX shared library libembodied_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[ 82%] Built target embodied_interfaces__rosidl_typesupport_introspection_cpp
+[ 83%] [32m[1mLinking CXX shared library libembodied_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[ 83%] Built target embodied_interfaces__rosidl_typesupport_fastrtps_c
+[ 84%] [32m[1mLinking CXX shared library libembodied_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[ 84%] Built target embodied_interfaces__rosidl_typesupport_fastrtps_cpp
+[ 84%] Built target embodied_interfaces
+[ 85%] [34m[1mGenerating Python code for ROS interfaces[0m
+[ 85%] Built target embodied_interfaces__py
+[ 86%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_py.dir/rosidl_generator_py/embodied_interfaces/msg/_detected_object_s.c.o[0m
+[ 87%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_py.dir/rosidl_generator_py/embodied_interfaces/msg/_obstacle_array_s.c.o[0m
+[ 89%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_py.dir/rosidl_generator_py/embodied_interfaces/action/_navigate_to_target_s.c.o[0m
+[ 89%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_py.dir/rosidl_generator_py/embodied_interfaces/msg/_detected_object_array_s.c.o[0m
+[ 90%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_py.dir/rosidl_generator_py/embodied_interfaces/action/_execute_mission_s.c.o[0m
+[ 91%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_py.dir/rosidl_generator_py/embodied_interfaces/srv/_query_object_s.c.o[0m
+[ 92%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_py.dir/rosidl_generator_py/embodied_interfaces/msg/_task_spec_s.c.o[0m
+[ 93%] [32mBuilding C object CMakeFiles/embodied_interfaces__rosidl_generator_py.dir/rosidl_generator_py/embodied_interfaces/srv/_parse_instruction_s.c.o[0m
+[ 94%] [32m[1mLinking C shared library libembodied_interfaces__rosidl_generator_py.so[0m
+[ 94%] Built target embodied_interfaces__rosidl_generator_py
+[ 95%] [32mBuilding C object CMakeFiles/embodied_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/embodied_interfaces/_embodied_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[ 96%] [32mBuilding C object CMakeFiles/embodied_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/embodied_interfaces/_embodied_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[ 97%] [32mBuilding C object CMakeFiles/embodied_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/embodied_interfaces/_embodied_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 98%] [32m[1mLinking C shared module rosidl_generator_py/embodied_interfaces/embodied_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[ 99%] [32m[1mLinking C shared module rosidl_generator_py/embodied_interfaces/embodied_interfaces_s__rosidl_typesupport_c.so[0m
+[100%] [32m[1mLinking C shared module rosidl_generator_py/embodied_interfaces/embodied_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[100%] Built target embodied_interfaces_s__rosidl_typesupport_c
+[100%] Built target embodied_interfaces_s__rosidl_typesupport_fastrtps_c
+[100%] Built target embodied_interfaces_s__rosidl_typesupport_introspection_c
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/ament_index/resource_index/rosidl_interfaces/embodied_interfaces
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/msg/DetectedObject.json
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/msg/DetectedObjectArray.json
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/msg/TaskSpec.json
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/msg/ObstacleArray.json
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/srv/ParseInstruction.json
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/srv/QueryObject.json
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/action/NavigateToTarget.json
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/action/ExecuteMission.json
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/execute_mission__functions.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/execute_mission__struct.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/execute_mission__type_support.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/navigate_to_target__functions.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/navigate_to_target__struct.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/navigate_to_target__type_support.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/execute_mission.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/navigate_to_target.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object__functions.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object__struct.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object__type_support.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object_array__functions.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object_array__struct.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object_array__type_support.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/obstacle_array__functions.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/obstacle_array__struct.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/obstacle_array__type_support.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/task_spec__functions.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/task_spec__struct.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/task_spec__type_support.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detected_object.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detected_object_array.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/obstacle_array.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/rosidl_generator_c__visibility_control.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/task_spec.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/parse_instruction__functions.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/parse_instruction__struct.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/parse_instruction__type_support.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/query_object__functions.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/query_object__struct.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/query_object__type_support.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/parse_instruction.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/query_object.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/environment/library_path.sh
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/environment/library_path.dsv
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/execute_mission__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/navigate_to_target__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object_array__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/obstacle_array__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/task_spec__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/parse_instruction__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/query_object__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/execute_mission__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/navigate_to_target__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object_array__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/obstacle_array__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/task_spec__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/parse_instruction__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/query_object__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/execute_mission__builder.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/execute_mission__struct.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/execute_mission__traits.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/execute_mission__type_support.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/navigate_to_target__builder.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/navigate_to_target__struct.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/navigate_to_target__traits.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/navigate_to_target__type_support.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/execute_mission.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/navigate_to_target.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object__builder.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object__struct.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object__traits.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object__type_support.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object_array__builder.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object_array__struct.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object_array__traits.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object_array__type_support.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/obstacle_array__builder.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/obstacle_array__struct.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/obstacle_array__traits.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/obstacle_array__type_support.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/task_spec__builder.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/task_spec__struct.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/task_spec__traits.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/task_spec__type_support.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detected_object.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detected_object_array.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/obstacle_array.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/task_spec.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/parse_instruction__builder.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/parse_instruction__struct.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/parse_instruction__traits.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/parse_instruction__type_support.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/query_object__builder.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/query_object__struct.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/query_object__traits.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/query_object__type_support.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/parse_instruction.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/query_object.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/execute_mission__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/navigate_to_target__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object_array__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/obstacle_array__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/task_spec__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/parse_instruction__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/query_object__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/execute_mission__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/action/detail/navigate_to_target__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/detected_object_array__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/obstacle_array__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/msg/detail/task_spec__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/parse_instruction__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/include/embodied_interfaces/embodied_interfaces/srv/detail/query_object__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/environment/pythonpath.sh
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/environment/pythonpath.dsv
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces-2.0.0-py3.12.egg-info/PKG-INFO
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces-2.0.0-py3.12.egg-info/SOURCES.txt
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces-2.0.0-py3.12.egg-info/dependency_links.txt
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces-2.0.0-py3.12.egg-info/top_level.txt
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/__init__.py
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/_embodied_interfaces_s.ep.rosidl_typesupport_c.c
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/_embodied_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/_embodied_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/action/__init__.py
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/action/_execute_mission.py
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/action/_execute_mission_s.c
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/action/_navigate_to_target.py
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/action/_navigate_to_target_s.c
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/embodied_interfaces_s__rosidl_typesupport_c.so
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/embodied_interfaces_s__rosidl_typesupport_fastrtps_c.so
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/embodied_interfaces_s__rosidl_typesupport_introspection_c.so
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg/__init__.py
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg/_detected_object.py
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg/_detected_object_array.py
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg/_detected_object_array_s.c
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg/_detected_object_s.c
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg/_obstacle_array.py
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg/_obstacle_array_s.c
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg/_task_spec.py
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg/_task_spec_s.c
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/srv/__init__.py
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/srv/_parse_instruction.py
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/srv/_parse_instruction_s.c
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/srv/_query_object.py
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/srv/_query_object_s.c
+-- Up-to-date symlink: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/embodied_interfaces_s__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date symlink: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/embodied_interfaces_s__rosidl_typesupport_introspection_c.so
+-- Up-to-date symlink: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/embodied_interfaces_s__rosidl_typesupport_c.so
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/msg/DetectedObject.idl
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/msg/DetectedObjectArray.idl
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/msg/TaskSpec.idl
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/msg/ObstacleArray.idl
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/srv/ParseInstruction.idl
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/srv/QueryObject.idl
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/action/NavigateToTarget.idl
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/action/ExecuteMission.idl
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/msg/DetectedObject.msg
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/msg/DetectedObjectArray.msg
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/msg/TaskSpec.msg
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/msg/ObstacleArray.msg
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/srv/ParseInstruction.srv
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/srv/QueryObject.srv
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/action/NavigateToTarget.action
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/action/ExecuteMission.action
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/ament_index/resource_index/package_run_dependencies/embodied_interfaces
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/ament_index/resource_index/parent_prefix_path/embodied_interfaces
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/environment/ament_prefix_path.sh
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/environment/ament_prefix_path.dsv
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/environment/path.sh
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/environment/path.dsv
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/local_setup.bash
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/local_setup.sh
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/local_setup.zsh
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/local_setup.dsv
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/package.dsv
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/ament_index/resource_index/packages/embodied_interfaces
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/rosidl_cmake-extras.cmake
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/embodied_interfacesConfig.cmake
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/embodied_interfacesConfig-version.cmake
+-- Symlinking: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/package.xml
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_generator_c.so
+-- Set runtime path of "/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_generator_c.so" to ""
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_typesupport_fastrtps_c.so
+-- Set runtime path of "/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_typesupport_introspection_c.so
+-- Set runtime path of "/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_typesupport_c.so
+-- Set runtime path of "/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_typesupport_c.so" to ""
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_typesupport_fastrtps_cpp.so
+-- Set runtime path of "/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_typesupport_introspection_cpp.so
+-- Set runtime path of "/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_typesupport_cpp.so
+-- Set runtime path of "/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_typesupport_cpp.so" to ""
+Listing '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces'...
+Compiling '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/__init__.py'...
+Listing '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/action'...
+Compiling '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/action/__init__.py'...
+Compiling '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/action/_execute_mission.py'...
+Compiling '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/action/_navigate_to_target.py'...
+Listing '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg'...
+Compiling '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg/__init__.py'...
+Compiling '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg/_detected_object.py'...
+Compiling '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg/_detected_object_array.py'...
+Compiling '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg/_obstacle_array.py'...
+Compiling '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/msg/_task_spec.py'...
+Listing '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/srv'...
+Compiling '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/srv/__init__.py'...
+Compiling '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/srv/_parse_instruction.py'...
+Compiling '/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages/embodied_interfaces/srv/_query_object.py'...
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_generator_py.so
+-- Set runtime path of "/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/libembodied_interfaces__rosidl_generator_py.so" to ""
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/export_embodied_interfaces__rosidl_generator_cExport.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/export_embodied_interfaces__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/export_embodied_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/export_embodied_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/embodied_interfaces__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/embodied_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/embodied_interfaces__rosidl_typesupport_cExport.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/embodied_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/export_embodied_interfaces__rosidl_generator_cppExport.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/export_embodied_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/export_embodied_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/embodied_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/embodied_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/embodied_interfaces__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/embodied_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/export_embodied_interfaces__rosidl_generator_pyExport.cmake
+-- Installing: /home/white-devil/Documents/robot_ws/install/embodied_interfaces/share/embodied_interfaces/cmake/export_embodied_interfaces__rosidl_generator_pyExport-noconfig.cmake

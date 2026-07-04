@@ -1,0 +1,28 @@
+# Goal: walk to a world-frame XY point and stop within stop_distance.
+# The navigator owns BOTH the global replanning (A* over the world model's
+# occupancy grid, re-run whenever that grid changes near the current path)
+# and the local reactive layer (modified-APF heading, unchanged math from
+# perception_utils.modified_apf_heading, now driven by live ObstacleArray
+# messages instead of a function argument). Callers never see that split --
+# they get one action with continuous feedback.
+
+geometry_msgs/Point target_xy
+float32 stop_distance
+bool allow_replanning        # False pins the global path once computed; True
+                              # (default expectation) lets fresh obstacles
+                              # trigger a full replan mid-execution
+---
+bool success
+string message
+uint8 STATUS_ARRIVED=0
+uint8 STATUS_BLOCKED=1
+uint8 STATUS_ABORTED=2
+uint8 final_status
+---
+geometry_msgs/Point current_xy
+float32 distance_remaining
+bool replanned_this_cycle    # True on any cycle where a fresh obstacle
+                              # forced a new global path -- surfaced so
+                              # task_executor_node can log/react to it
+                              # rather than replanning being invisible
+uint8 obstacles_in_view

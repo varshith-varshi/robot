@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from embodied_interfaces/srv/ParseInstruction.srv
+// generated code does not contain a copyright notice
+
+#include "embodied_interfaces/msg/TaskSpec.idl"
+
+module embodied_interfaces {
+  module srv {
+    struct ParseInstruction_Request {
+      string instruction;
+    };
+    struct ParseInstruction_Response {
+      boolean success;
+
+      @verbatim (language="comment", text=
+        "error detail if success == False")
+      string message;
+
+      embodied_interfaces::msg::TaskSpec task;
+    };
+  };
+};

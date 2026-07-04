@@ -1,0 +1,1 @@
+/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_typesupport_introspection_c/embodied_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h

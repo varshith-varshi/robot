@@ -1,0 +1,34 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from embodied_interfaces/msg/TaskSpec.msg
+// generated code does not contain a copyright notice
+
+
+module embodied_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "Structured task, one-shot output of task_planner_node -- mirrors" "\n"
+      "llm_task_planner.py's parse_instruction() dict exactly, just typed.")
+    struct TaskSpec {
+      @verbatim (language="comment", text=
+        "original operator text, kept for logging/replay")
+      string instruction;
+
+      @verbatim (language="comment", text=
+        "must be in the shared object-class vocabulary")
+      string target_class;
+
+      @verbatim (language="comment", text=
+        "\"go_to\" | \"inspect\" | \"find\"")
+      string action;
+
+      @verbatim (language="comment", text=
+        "\"\" if none")
+      string attribute;
+
+      @verbatim (language="comment", text=
+        "False if this came from the offline fallback parser --" "\n"
+        "executor/logging should treat that as lower-trust")
+      boolean from_llm;
+    };
+  };
+};

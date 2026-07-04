@@ -1,0 +1,55 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from embodied_interfaces/action/NavigateToTarget.action
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+
+module embodied_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal: walk to a world-frame XY point and stop within stop_distance." "\n"
+      "The navigator owns BOTH the global replanning (A* over the world model's" "\n"
+      "occupancy grid, re-run whenever that grid changes near the current path)" "\n"
+      "and the local reactive layer (modified-APF heading, unchanged math from" "\n"
+      "perception_utils.modified_apf_heading, now driven by live ObstacleArray" "\n"
+      "messages instead of a function argument). Callers never see that split --" "\n"
+      "they get one action with continuous feedback.")
+    struct NavigateToTarget_Goal {
+      geometry_msgs::msg::Point target_xy;
+
+      float stop_distance;
+
+      @verbatim (language="comment", text=
+        "False pins the global path once computed; True" "\n"
+        "(default expectation) lets fresh obstacles" "\n"
+        "trigger a full replan mid-execution")
+      boolean allow_replanning;
+    };
+    module NavigateToTarget_Result_Constants {
+      const uint8 STATUS_ARRIVED = 0;
+      const uint8 STATUS_BLOCKED = 1;
+      const uint8 STATUS_ABORTED = 2;
+    };
+    struct NavigateToTarget_Result {
+      boolean success;
+
+      string message;
+
+      uint8 final_status;
+    };
+    struct NavigateToTarget_Feedback {
+      geometry_msgs::msg::Point current_xy;
+
+      float distance_remaining;
+
+      @verbatim (language="comment", text=
+        "True on any cycle where a fresh obstacle" "\n"
+        "forced a new global path -- surfaced so" "\n"
+        "task_executor_node can log/react to it" "\n"
+        "rather than replanning being invisible")
+      boolean replanned_this_cycle;
+
+      uint8 obstacles_in_view;
+    };
+  };
+};

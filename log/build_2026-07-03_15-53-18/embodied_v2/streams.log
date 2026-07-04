@@ -1,0 +1,48 @@
+[0.894s] Invoking command in '/home/white-devil/Documents/robot_ws/build/embodied_v2': AMENT_PREFIX_PATH=/home/white-devil/Documents/robot_ws/install/embodied_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/white-devil/Documents/robot_ws/install/embodied_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/white-devil/Documents/robot_ws/build/embodied_v2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/white-devil/Documents/robot_ws/install/embodied_v2/lib/python3.12/site-packages:/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/white-devil/Documents/robot_ws/build/embodied_v2/build --no-deps symlink_data
+[1.054s] /usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options
+[1.054s] !!
+[1.054s] 
+[1.054s]         ********************************************************************************
+[1.054s]         Usage of dash-separated 'script-dir' will not be supported in future
+[1.055s]         versions. Please use the underscore name 'script_dir' instead.
+[1.055s] 
+[1.055s]         This deprecation is overdue, please update your project and remove deprecated
+[1.055s]         calls to avoid build errors in the future.
+[1.055s] 
+[1.055s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[1.055s]         ********************************************************************************
+[1.055s] 
+[1.055s] !!
+[1.055s]   opt = self.warn_dash_deprecation(opt, section)
+[1.238s] running develop
+[1.434s] running egg_info
+[1.434s] creating embodied_v2.egg-info
+[1.458s] writing embodied_v2.egg-info/PKG-INFO
+[1.458s] writing dependency_links to embodied_v2.egg-info/dependency_links.txt
+[1.459s] writing entry points to embodied_v2.egg-info/entry_points.txt
+[1.459s] writing requirements to embodied_v2.egg-info/requires.txt
+[1.459s] writing top-level names to embodied_v2.egg-info/top_level.txt
+[1.459s] writing manifest file 'embodied_v2.egg-info/SOURCES.txt'
+[1.506s] reading manifest file 'embodied_v2.egg-info/SOURCES.txt'
+[1.506s] writing manifest file 'embodied_v2.egg-info/SOURCES.txt'
+[1.523s] running build_ext
+[1.523s] Creating /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/python3.12/site-packages/embodied-v2.egg-link (link to .)
+[1.523s] Installing navigator_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+[1.523s] Installing perception_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+[1.523s] Installing sim_bridge_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+[1.524s] Installing task_executor_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+[1.524s] Installing task_planner_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+[1.524s] Installing world_model_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+[1.524s] 
+[1.524s] Installed /home/white-devil/Documents/robot_ws/build/embodied_v2
+[1.524s] running symlink_data
+[1.524s] creating /home/white-devil/Documents/robot_ws/install/embodied_v2/share/ament_index
+[1.524s] creating /home/white-devil/Documents/robot_ws/install/embodied_v2/share/ament_index/resource_index
+[1.524s] creating /home/white-devil/Documents/robot_ws/install/embodied_v2/share/ament_index/resource_index/packages
+[1.524s] symbolically linking /home/white-devil/Documents/robot_ws/build/embodied_v2/resource/embodied_v2 -> /home/white-devil/Documents/robot_ws/install/embodied_v2/share/ament_index/resource_index/packages
+[1.524s] symbolically linking /home/white-devil/Documents/robot_ws/build/embodied_v2/package.xml -> /home/white-devil/Documents/robot_ws/install/embodied_v2/share/embodied_v2
+[1.524s] creating /home/white-devil/Documents/robot_ws/install/embodied_v2/share/embodied_v2/launch
+[1.524s] symbolically linking /home/white-devil/Documents/robot_ws/build/embodied_v2/launch/embodied_v2_bringup.launch.py -> /home/white-devil/Documents/robot_ws/install/embodied_v2/share/embodied_v2/launch
+[1.524s] creating /home/white-devil/Documents/robot_ws/install/embodied_v2/share/embodied_v2/config
+[1.524s] symbolically linking /home/white-devil/Documents/robot_ws/build/embodied_v2/config/params.yaml -> /home/white-devil/Documents/robot_ws/install/embodied_v2/share/embodied_v2/config
+[1.575s] Invoked command in '/home/white-devil/Documents/robot_ws/build/embodied_v2' returned '0': AMENT_PREFIX_PATH=/home/white-devil/Documents/robot_ws/install/embodied_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/white-devil/Documents/robot_ws/install/embodied_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/white-devil/Documents/robot_ws/build/embodied_v2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/white-devil/Documents/robot_ws/install/embodied_v2/lib/python3.12/site-packages:/home/white-devil/Documents/robot_ws/install/embodied_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/white-devil/Documents/robot_ws/build/embodied_v2/build --no-deps symlink_data

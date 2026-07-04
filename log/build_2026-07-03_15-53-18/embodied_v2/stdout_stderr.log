@@ -1,0 +1,46 @@
+/usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options
+!!
+
+        ********************************************************************************
+        Usage of dash-separated 'script-dir' will not be supported in future
+        versions. Please use the underscore name 'script_dir' instead.
+
+        This deprecation is overdue, please update your project and remove deprecated
+        calls to avoid build errors in the future.
+
+        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+        ********************************************************************************
+
+!!
+  opt = self.warn_dash_deprecation(opt, section)
+running develop
+running egg_info
+creating embodied_v2.egg-info
+writing embodied_v2.egg-info/PKG-INFO
+writing dependency_links to embodied_v2.egg-info/dependency_links.txt
+writing entry points to embodied_v2.egg-info/entry_points.txt
+writing requirements to embodied_v2.egg-info/requires.txt
+writing top-level names to embodied_v2.egg-info/top_level.txt
+writing manifest file 'embodied_v2.egg-info/SOURCES.txt'
+reading manifest file 'embodied_v2.egg-info/SOURCES.txt'
+writing manifest file 'embodied_v2.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/python3.12/site-packages/embodied-v2.egg-link (link to .)
+Installing navigator_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+Installing perception_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+Installing sim_bridge_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+Installing task_executor_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+Installing task_planner_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+Installing world_model_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+
+Installed /home/white-devil/Documents/robot_ws/build/embodied_v2
+running symlink_data
+creating /home/white-devil/Documents/robot_ws/install/embodied_v2/share/ament_index
+creating /home/white-devil/Documents/robot_ws/install/embodied_v2/share/ament_index/resource_index
+creating /home/white-devil/Documents/robot_ws/install/embodied_v2/share/ament_index/resource_index/packages
+symbolically linking /home/white-devil/Documents/robot_ws/build/embodied_v2/resource/embodied_v2 -> /home/white-devil/Documents/robot_ws/install/embodied_v2/share/ament_index/resource_index/packages
+symbolically linking /home/white-devil/Documents/robot_ws/build/embodied_v2/package.xml -> /home/white-devil/Documents/robot_ws/install/embodied_v2/share/embodied_v2
+creating /home/white-devil/Documents/robot_ws/install/embodied_v2/share/embodied_v2/launch
+symbolically linking /home/white-devil/Documents/robot_ws/build/embodied_v2/launch/embodied_v2_bringup.launch.py -> /home/white-devil/Documents/robot_ws/install/embodied_v2/share/embodied_v2/launch
+creating /home/white-devil/Documents/robot_ws/install/embodied_v2/share/embodied_v2/config
+symbolically linking /home/white-devil/Documents/robot_ws/build/embodied_v2/config/params.yaml -> /home/white-devil/Documents/robot_ws/install/embodied_v2/share/embodied_v2/config

@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/action/detail/execute_mission__type_support_c.cpp.o"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/action/detail/execute_mission__type_support_c.cpp.o.d"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/action/detail/navigate_to_target__type_support_c.cpp.o"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/action/detail/navigate_to_target__type_support_c.cpp.o.d"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/detected_object__type_support_c.cpp.o"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/detected_object__type_support_c.cpp.o.d"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/detected_object_array__type_support_c.cpp.o"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/detected_object_array__type_support_c.cpp.o.d"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/obstacle_array__type_support_c.cpp.o"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/obstacle_array__type_support_c.cpp.o.d"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/task_spec__type_support_c.cpp.o"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/task_spec__type_support_c.cpp.o.d"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/srv/detail/parse_instruction__type_support_c.cpp.o"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/srv/detail/parse_instruction__type_support_c.cpp.o.d"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/srv/detail/query_object__type_support_c.cpp.o"
+  "CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/embodied_interfaces/srv/detail/query_object__type_support_c.cpp.o.d"
+  "libembodied_interfaces__rosidl_typesupport_fastrtps_c.pdb"
+  "libembodied_interfaces__rosidl_typesupport_fastrtps_c.so"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/action/detail/execute_mission__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/action/detail/execute_mission__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/action/detail/navigate_to_target__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/action/detail/navigate_to_target__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/detected_object__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/detected_object__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/detected_object_array__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/detected_object_array__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/obstacle_array__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/obstacle_array__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/task_spec__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/msg/detail/task_spec__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/srv/detail/parse_instruction__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/srv/detail/parse_instruction__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/srv/detail/query_object__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/embodied_interfaces/srv/detail/query_object__type_support_c.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/embodied_interfaces__rosidl_typesupport_fastrtps_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -1,0 +1,16 @@
+# Top-level entry point: one natural-language instruction in, task-complete
+# out. This is the AutoRT-style orchestration boundary -- everything above
+# this line is "what should the robot do", everything below is "how".
+# A future multi-step planner just calls this action repeatedly / chains
+# instructions server-side; the interface itself doesn't need to change.
+
+string instruction
+---
+bool success
+string message
+embodied_interfaces/TaskSpec task   # echoed back for logging/replay
+---
+string state                 # "PLANNING" | "SCAN" | "INVESTIGATE" | "APPROACH"
+                              # | "ARRIVED" | "EXECUTING_ACTION" | "DONE" | "FAILED"
+string status_text
+geometry_msgs/Point last_known_target_xy

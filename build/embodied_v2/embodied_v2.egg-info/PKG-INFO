@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: embodied-v2
+Version: 2.0.0
+Summary: V2 embodied humanoid task stack (see package.xml).
+Maintainer: robot-team
+Maintainer-email: you@example.com
+License: Apache-2.0

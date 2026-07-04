@@ -1,0 +1,1 @@
+/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_generator_c/embodied_interfaces/msg/detail/obstacle_array__type_support.h

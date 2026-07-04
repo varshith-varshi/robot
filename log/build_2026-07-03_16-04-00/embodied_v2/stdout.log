@@ -1,0 +1,21 @@
+running develop
+running egg_info
+writing embodied_v2.egg-info/PKG-INFO
+writing dependency_links to embodied_v2.egg-info/dependency_links.txt
+writing entry points to embodied_v2.egg-info/entry_points.txt
+writing requirements to embodied_v2.egg-info/requires.txt
+writing top-level names to embodied_v2.egg-info/top_level.txt
+reading manifest file 'embodied_v2.egg-info/SOURCES.txt'
+writing manifest file 'embodied_v2.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/python3.12/site-packages/embodied-v2.egg-link (link to .)
+Installing navigator_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+Installing perception_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+Installing robot_viewer_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+Installing sim_bridge_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+Installing task_executor_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+Installing task_planner_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+Installing world_model_node script to /home/white-devil/Documents/robot_ws/install/embodied_v2/lib/embodied_v2
+
+Installed /home/white-devil/Documents/robot_ws/build/embodied_v2
+running symlink_data

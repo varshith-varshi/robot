@@ -1,0 +1,8 @@
+/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:msg/DetectedObject.idl
+/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:msg/DetectedObjectArray.idl
+/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:msg/TaskSpec.idl
+/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:msg/ObstacleArray.idl
+/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:srv/ParseInstruction.idl
+/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:srv/QueryObject.idl
+/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:action/NavigateToTarget.idl
+/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:action/ExecuteMission.idl

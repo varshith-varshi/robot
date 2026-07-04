@@ -1,0 +1,1 @@
+/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_typesupport_fastrtps_c/embodied_interfaces/srv/detail/query_object__rosidl_typesupport_fastrtps_c.h

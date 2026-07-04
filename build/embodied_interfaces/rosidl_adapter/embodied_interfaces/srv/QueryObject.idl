@@ -1,0 +1,32 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from embodied_interfaces/srv/QueryObject.srv
+// generated code does not contain a copyright notice
+
+#include "embodied_interfaces/msg/DetectedObject.idl"
+
+module embodied_interfaces {
+  module srv {
+    @verbatim (language="comment", text=
+      "\"Has the world model already localized something matching this class" "\n"
+      "(and, optionally, attribute)?\" -- lets task_executor_node skip SCAN" "\n"
+      "entirely if the target was already seen and fused into the map on a" "\n"
+      "previous pass, instead of only ever trusting the current instant's" "\n"
+      "perception like V1 did.")
+    struct QueryObject_Request {
+      string target_class;
+
+      @verbatim (language="comment", text=
+        "\"\" to ignore attribute matching")
+      string attribute;
+
+      @verbatim (language="comment", text=
+        "reject matches staler than this; 0 = no limit")
+      float max_age_sec;
+    };
+    struct QueryObject_Response {
+      boolean found;
+
+      embodied_interfaces::msg::DetectedObject match;
+    };
+  };
+};

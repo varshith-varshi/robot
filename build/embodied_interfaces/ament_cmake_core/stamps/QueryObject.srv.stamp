@@ -1,0 +1,12 @@
+# "Has the world model already localized something matching this class
+# (and, optionally, attribute)?" -- lets task_executor_node skip SCAN
+# entirely if the target was already seen and fused into the map on a
+# previous pass, instead of only ever trusting the current instant's
+# perception like V1 did.
+
+string target_class
+string attribute            # "" to ignore attribute matching
+float32 max_age_sec          # reject matches staler than this; 0 = no limit
+---
+bool found
+embodied_interfaces/DetectedObject match

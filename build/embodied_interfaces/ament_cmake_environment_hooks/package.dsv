@@ -1,0 +1,4 @@
+source;share/embodied_interfaces/local_setup.bash
+source;share/embodied_interfaces/local_setup.dsv
+source;share/embodied_interfaces/local_setup.sh
+source;share/embodied_interfaces/local_setup.zsh

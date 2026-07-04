@@ -1,0 +1,6 @@
+setup.py
+embodied_interfaces/__init__.py
+embodied_interfaces.egg-info/PKG-INFO
+embodied_interfaces.egg-info/SOURCES.txt
+embodied_interfaces.egg-info/dependency_links.txt
+embodied_interfaces.egg-info/top_level.txt

@@ -1,0 +1,22 @@
+{
+  "package_name": "embodied_interfaces",
+  "output_dir": "/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_generator_type_description/embodied_interfaces",
+  "idl_tuples": [
+    "/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:msg/DetectedObject.idl",
+    "/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:msg/DetectedObjectArray.idl",
+    "/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:msg/TaskSpec.idl",
+    "/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:msg/ObstacleArray.idl",
+    "/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:srv/ParseInstruction.idl",
+    "/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:srv/QueryObject.idl",
+    "/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:action/NavigateToTarget.idl",
+    "/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_adapter/embodied_interfaces:action/ExecuteMission.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "action_msgs:/opt/ros/jazzy/share/action_msgs",
+    "unique_identifier_msgs:/opt/ros/jazzy/share/unique_identifier_msgs"
+  ]
+}

@@ -1,0 +1,16 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from embodied_interfaces/msg/DetectedObjectArray.msg
+// generated code does not contain a copyright notice
+
+#include "embodied_interfaces/msg/DetectedObject.idl"
+#include "std_msgs/msg/Header.idl"
+
+module embodied_interfaces {
+  module msg {
+    struct DetectedObjectArray {
+      std_msgs::msg::Header header;
+
+      sequence<embodied_interfaces::msg::DetectedObject> objects;
+    };
+  };
+};

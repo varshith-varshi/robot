@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/white-devil/Documents/robot_ws/build/embodied_interfaces/rosidl_generator_py/embodied_interfaces/embodied_interfaces_s__rosidl_typesupport_introspection_c.so" "TARGETS" "embodied_interfaces_s__rosidl_typesupport_introspection_c" "DESTINATION" "lib/python3.12/site-packages/embodied_interfaces")
